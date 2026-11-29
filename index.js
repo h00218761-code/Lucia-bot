@@ -5,10 +5,10 @@ const path = require('path');
 
 const HOST = 'Eddie-9c1k.aternos.me';
 const PORT = 52063;
-const USERNAME = 'Jason';
+const USERNAME = 'Lucia';
 
 const STAY_MS = 1800 * 1000;  // time spent on the server
-const AWAY_MS = 1800 * 1000;  // time spent offline before rejoining
+const AWAY_MS = 2100 * 1000;  // time spent offline before rejoining
 const RETRY_MS = 30 * 1000;   // retry delay if the connection drops unexpectedly
 
 const WEB_PORT = process.env.PORT || 3000;
